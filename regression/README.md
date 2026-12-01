@@ -51,9 +51,9 @@ imporved Randomforest is better than previous random forest(errors dicrease, sam
 but linear model still the best model has :the higher r_squared(99.9% of data is trained by the linear model), and the less errors on predicting monthlycharges (error = 1.11$).   
 
 ## Save the model  
-Using pickle and joblib, the model is saved :  
+Saved model location :  
 
-regression\tecno_customer_regression.pkl
-regression\telco_customer_regression.joblib
+regression\tecno_customer_regression.pkl  
+regression\telco_customer_regression.joblib  
 
 
