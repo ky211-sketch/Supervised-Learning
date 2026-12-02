@@ -6,7 +6,7 @@ for two different tasks: classification and regression.
  
 
 ## Dataset
-the dataset is dowleaded from kaggle, containing 7043 entries and 21 columns.  
+the dataset is downleaded from kaggle, containing 7043 entries and 21 columns.  
 
 WA_Fn-UseC_-Telco-Customer-Churn.csv
 

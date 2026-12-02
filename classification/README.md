@@ -6,7 +6,7 @@ This project is a Machine Learning application developed to predict customer chu
 
 ## About the Dataset :  
 
-The project uses the Telco Customer Churn dataset containing approximately 7,000 customer records, dowloaded from kaggle :   
+The project uses the Telco Customer Churn dataset containing approximately 7,000 customer records, downloaded from kaggle :   
      https://www.kaggle.com/datasets/blastchar/telco-customer-churn  
 
 
