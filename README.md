@@ -32,14 +32,14 @@ project/
 ├── README.md                  
 │  
 ├── classification/  
-│   ├── classification.py  
+│   ├── tec_customer_churn_classification.ipynb   
 │   └── README.md                 
 │  
 ├── regression/  
-│   ├── regression.py  
+│   ├── tecno_Customer_churn_regression.ipynb   
 │   └── README.md                
 │  
-├── dataset.csv  
+├── WA_Fn-UseC_-Telco-Customer-Churn.csv    
 │     
 │  
 └── .gitignore  
