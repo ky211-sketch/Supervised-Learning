@@ -27,22 +27,22 @@ See libraries used following :
 requirements.txt
 
 ## Project Structure
-project/
-│
-├── README.md                
-│
-├── classification/
-│   ├── classification.py
-│   └── README.md               
-│
-├── regression/
-│   ├── regression.py
-│   └── README.md              
-│
-├── dataset.csv
-│   
-│
-└── .gitignore
-|
-│
-└── requirements.txt 
+project/  
+│  
+├── README.md                  
+│  
+├── classification/  
+│   ├── classification.py  
+│   └── README.md                 
+│  
+├── regression/  
+│   ├── regression.py  
+│   └── README.md                
+│  
+├── dataset.csv  
+│     
+│  
+└── .gitignore  
+|  
+│  
+└── requirements.txt   
